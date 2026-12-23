@@ -32,8 +32,8 @@ can be referenced as `${ENV_VAR}` instead of being written in plain text.
 ```yaml
 # ddmcproxy.yml
 
-# Optional. Default: https://mcp.datadoghq.com/api/unstable/mcp-server/mcp
-# endpoint: https://mcp.datadoghq.com/api/unstable/mcp-server/mcp
+# Optional. Default: https://mcp.datadoghq.com/v1/mcp
+# endpoint: https://mcp.datadoghq.com/v1/mcp
 
 orgs:
   # Each org authenticates with EITHER a token (a PAT or SAT) OR the legacy
@@ -44,7 +44,7 @@ orgs:
     api_key: ${BAR_DD_API_KEY}
     app_key: ${BAR_DD_APP_KEY}
     # Optional per-org endpoint override (e.g. for a different Datadog site).
-    # endpoint: https://mcp.datadoghq.eu/api/unstable/mcp-server/mcp
+    # endpoint: https://mcp.datadoghq.eu/v1/mcp
 ```
 
 Authentication per org is one of:

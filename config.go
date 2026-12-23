@@ -9,7 +9,7 @@ import (
 
 // DefaultEndpoint is the Datadog MCP server endpoint used when a config or an
 // org does not override it. See https://docs.datadoghq.com/bits_ai/mcp_server/setup/
-const DefaultEndpoint = "https://mcp.datadoghq.com/api/unstable/mcp-server/mcp"
+const DefaultEndpoint = "https://mcp.datadoghq.com/v1/mcp"
 
 // OrgConfig holds the credentials for a single Datadog organization.
 //

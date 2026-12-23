@@ -28,7 +28,7 @@ orgs:
   - name: org2
     api_key: api2
     app_key: ${TEST_APP_KEY}
-    endpoint: https://mcp.datadoghq.eu/api/unstable/mcp-server/mcp
+    endpoint: https://mcp.datadoghq.eu/v1/mcp
 `)
 
 	config, err := LoadConfig(path)
@@ -40,7 +40,7 @@ orgs:
 	assert.Equal(t, DefaultEndpoint, config.Org("org1").Endpoint)
 
 	// Per-org endpoint override is kept.
-	assert.Equal(t, "https://mcp.datadoghq.eu/api/unstable/mcp-server/mcp", config.Org("org2").Endpoint)
+	assert.Equal(t, "https://mcp.datadoghq.eu/v1/mcp", config.Org("org2").Endpoint)
 
 	// Env expansion.
 	assert.Equal(t, "app-from-env", config.Org("org2").AppKey)
